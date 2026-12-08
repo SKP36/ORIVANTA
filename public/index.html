@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f1e9"><meta name="description" content="Orivanta — an evidence-led decision workspace that turns operational signals into accountable action.">
+<title>Orivanta — Decision Intelligence Workspace</title><link rel="icon" type="image/svg+xml" href="/orivanta-mark.svg"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="auth-screen" id="authScreen">
+ <form class="auth-card" id="authForm">
+  <div class="auth-brand"><span class="brand-mark">◉</span><span><b>orivanta</b><small>PRIVATE DECISION SPACE</small></span></div>
+  <div class="eyebrow">YOUR ADAPTIVE WORKSPACE</div><h1 id="authTitle">Welcome <em>back.</em></h1><p class="muted" id="authDescription">Sign in to access your private workspace.</p>
+  <label>Email address<input id="authEmail" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+  <label>Password<input id="authPassword" type="password" autocomplete="current-password" required minlength="12" maxlength="128" placeholder="At least 12 characters"></label>
+  <button class="primary-btn auth-submit" id="authSubmit" type="submit">Sign in ↗</button>
+  <p class="auth-error" id="authError" role="alert"></p>
+  <p class="auth-switch"><button type="button" id="resendVerify">Resend verification email</button> · <button type="button" id="forgotPassword">Forgot password?</button></p>
+  <p class="auth-switch" id="authSwitchText">New to Orivanta? <button type="button" id="authSwitch">Create an account</button></p>
+  <small class="auth-security">Private account · HttpOnly session cookie · Isolated workspace data</small>
+ </form>
+</div>
+<div class="app-shell" id="app" hidden>
+ <aside class="sidebar">
+  <a class="brand" href="#home"><span class="brand-mark">◉</span><span><b>orivanta</b><small>DECISION INTELLIGENCE</small></span></a>
+  <div class="workspace-label">WORKSPACE</div>
+  <nav class="main-nav" aria-label="Main navigation">
+   <button class="nav-item active" data-view="overview"><span>◈</span> Signal overview</button>
+   <button class="nav-item" data-view="transactions"><span>↗</span> Record explorer</button>
+   <button class="nav-item" data-view="analytics"><span>⌁</span> Customer signals</button>
+   <button class="nav-item" data-view="intelligence"><span>✧</span> Business intelligence</button>
+   <button class="nav-item" data-view="decision"><span>◉</span> Decision Room</button>
+   <button class="nav-item" data-view="map"><span>⌘</span> Signal Map</button>
+   <button class="nav-item" data-view="platform"><span>⌘</span> Workspace admin</button>
+   <button class="nav-item" data-view="library"><span>▤</span> Saved canvases</button>
+   <button class="nav-item" data-view="activity"><span>◷</span> Activity stream</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="connection"><i class="pulse-dot"></i><span><b id="connectionText">Connecting</b><small>LOCAL ENGINE · LIVE EVENTS</small></span></div><button class="nav-item" data-view="settings"><span>⚙</span> Preferences</button><div class="user-chip"><div class="avatar">SK</div><span><b id="signedInEmail">Account</b><small>Private workspace</small></span><span class="more">•••</span></div></div>
+ </aside>
+ <main class="main-area">
+  <header class="topbar"><div class="crumb"><span>WORKSPACE</span><b>/</b><strong id="crumbTitle">Signal overview</strong></div><div class="top-actions"><span class="live-pill"><i></i> LIVE ENGINE</span><button class="icon-btn" id="refreshBtn" title="Refresh data" aria-label="Refresh data">↻</button><button class="outline-btn" id="logoutBtn" type="button">Sign out</button></div></header>
+  <section class="content">
+   <div class="hero-row"><div><div class="eyebrow"><span class="spark">✳</span> EVIDENCE-LED DECISION WORKSPACE <span class="version">ORIVANTA 1.1</span></div><h1 id="pageTitle">Your work, <em>reconfigured.</em></h1><p class="subhead" id="pageSubtitle">One workspace. A thousand ways to get the work done.</p></div><div class="hero-date"><span>LOCAL SYSTEM TIME</span><b id="clock">--:--:--</b><small id="dateLabel">Loading…</small></div></div>
+   <section class="intent-box"><div class="intent-icon">✳</div><div class="intent-main"><label for="intentInput">DESCRIBE THE DECISION OR OUTCOME YOU NEED</label><div class="intent-entry"><input id="intentInput" placeholder="e.g. Investigate today's failed transactions and identify the root cause…" autocomplete="off"><button class="primary-btn" id="composeBtn"><span>Compose workspace</span><b>↗</b></button></div><div class="prompt-hints"><span>TRY:</span><button data-prompt="Investigate today's failed transactions and find the root cause">Investigate failures</button><button data-prompt="Prepare an executive revenue performance briefing">Revenue briefing</button><button data-prompt="Identify customers at risk of churn">Customer risk</button><button data-prompt="Check API latency and active service alerts">Service health</button></div></div></section>
+   <div class="transform-banner hidden" id="transformBanner"><div><span class="eyebrow">WHY THIS WORKSPACE</span><h3 id="transformTitle">Workspace composed</h3><p id="transformReason"></p></div><div class="confidence"><b id="confidenceValue">--</b><span>INTENT CONFIDENCE</span></div><button class="quiet-btn" id="dismissBanner">×</button></div>
+   <div class="section-heading"><div><span class="eyebrow" id="sectionEyebrow">LIVE BUSINESS SIGNALS</span><h2 id="sectionTitle">Signal overview</h2></div><div class="section-tools"><span class="updated-label" id="updatedLabel">SYNCING DATA</span><button class="outline-btn" id="addTransactionBtn">＋ Add transaction</button></div></div>
+   <div id="viewContent" aria-live="polite"><div class="loading">Connecting to Orivanta Signal Core…</div></div>
+   <footer><span>ORIVANTA <b>·</b> SIGNAL CORE</span><span>Clear signals. Traceable decisions. Measurable follow-through.</span><span id="apiStatus">API CHECKING</span></footer>
+  </section>
+ </main>
+</div>
+<div class="toast-region" id="toasts" aria-live="polite"></div>
+<dialog id="transactionDialog"><form method="dialog" id="transactionForm"><div class="dialog-head"><div><span class="eyebrow">DATA WORKBENCH</span><h2>Add transaction</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div class="form-grid"><label>Customer<input name="customer" required maxlength="100" placeholder="Customer / account name"></label><label>Amount (INR)<input name="amount" type="number" min="0" step="0.01" required placeholder="12500"></label><label>Status<select name="status"><option value="pending">Pending</option><option value="success">Success</option><option value="failed">Failed</option></select></label><label>Region<input name="region" placeholder="South"></label><label>Channel<select name="channel"><option>Web</option><option>Mobile</option><option>API</option><option>Branch</option></select></label><label>Reason<input name="reason" placeholder="Optional context"></label></div><div class="dialog-actions"><button class="outline-btn" value="cancel">Cancel</button><button class="primary-btn" id="saveTransactionBtn" value="default">Save transaction ↗</button></div></form></dialog>
+<dialog id="importDialog"><form method="dialog" id="importForm"><div class="dialog-head"><div><span class="eyebrow">BRING YOUR OWN DATA</span><h2>Import transaction CSV</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><p class="muted">Choose a <b>.csv file</b> or paste CSV text below. Required columns: <b>customer, amount</b>. Optional: status, reason, region, channel, currency, id, createdAt. Currency must be INR.</p><label class="file-pick-label">Choose CSV file<input id="csvFile" type="file" accept=".csv,text/csv"></label><p class="metric-foot" id="csvFileName">No file selected. You can also paste CSV text below.</p><textarea name="csv" rows="8" placeholder="customer,amount,status,reason,region,channel&#10;Acme Retail,12000,failed,Gateway timeout,South,Web"></textarea><div class="dialog-actions"><button class="outline-btn" value="cancel">Cancel</button><button class="primary-btn" id="importSubmit">Import records ↗</button></div></form></dialog>
+<script src="/app.js" defer></script>
+</body></html>

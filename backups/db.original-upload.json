@@ -1,0 +1,525 @@
+{
+  "transactions": [
+    {
+      "id": "TX-8EC1AEBD",
+      "customer": "Test2",
+      "amount": 100,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Recheck",
+      "region": "East",
+      "channel": "Web",
+      "createdAt": "2026-12-03T19:03:14.516Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-2E8FCFF0",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:19.480Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-B35C39DA",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:19.279Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-965E4694",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:19.071Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-BFF60EC6",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:18.584Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-C38E1501",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:17.391Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-0FDB43F8",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:17.191Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-EBEE49C4",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:16.495Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-548A2956",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:15.688Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-7F6348A2",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:14.608Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-8E9877DF",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:13.479Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-E6649677",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:12.375Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-1F87A9B7",
+      "customer": "Test1",
+      "amount": 1000,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Testing",
+      "region": "North",
+      "channel": "Web",
+      "createdAt": "2026-12-03T18:59:09.197Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-8041",
+      "customer": "Northstar Retail",
+      "amount": 12840,
+      "currency": "INR",
+      "status": "success",
+      "reason": "Resolved by workspace operator",
+      "region": "South",
+      "channel": "Web",
+      "createdAt": "2026-12-03T08:42:00.000Z",
+      "risk": "high"
+    },
+    {
+      "id": "TX-8042",
+      "customer": "Bluebird Foods",
+      "amount": 4590,
+      "currency": "INR",
+      "status": "success",
+      "reason": "",
+      "region": "West",
+      "channel": "Mobile",
+      "createdAt": "2026-12-03T08:45:00.000Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-8043",
+      "customer": "Aster Health",
+      "amount": 21900,
+      "currency": "INR",
+      "status": "failed",
+      "reason": "Issuer declined",
+      "region": "South",
+      "channel": "Web",
+      "createdAt": "2026-12-03T08:51:00.000Z",
+      "risk": "medium"
+    },
+    {
+      "id": "TX-8044",
+      "customer": "Cedar Logistics",
+      "amount": 8750,
+      "currency": "INR",
+      "status": "pending",
+      "reason": "Awaiting confirmation",
+      "region": "North",
+      "channel": "API",
+      "createdAt": "2026-12-03T09:02:00.000Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-8045",
+      "customer": "Orbit Learning",
+      "amount": 3200,
+      "currency": "INR",
+      "status": "failed",
+      "reason": "Authentication error",
+      "region": "East",
+      "channel": "Mobile",
+      "createdAt": "2026-12-03T09:10:00.000Z",
+      "risk": "high"
+    },
+    {
+      "id": "TX-8046",
+      "customer": "Juniper Energy",
+      "amount": 56700,
+      "currency": "INR",
+      "status": "success",
+      "reason": "",
+      "region": "West",
+      "channel": "API",
+      "createdAt": "2026-12-03T09:17:00.000Z",
+      "risk": "low"
+    },
+    {
+      "id": "TX-8047",
+      "customer": "Monarch Media",
+      "amount": 6900,
+      "currency": "INR",
+      "status": "failed",
+      "reason": "Gateway timeout",
+      "region": "South",
+      "channel": "Web",
+      "createdAt": "2026-12-03T09:23:00.000Z",
+      "risk": "high"
+    },
+    {
+      "id": "TX-8048",
+      "customer": "Willow Market",
+      "amount": 11400,
+      "currency": "INR",
+      "status": "success",
+      "reason": "",
+      "region": "North",
+      "channel": "Mobile",
+      "createdAt": "2026-12-03T09:30:00.000Z",
+      "risk": "low"
+    }
+  ],
+  "workspaces": [],
+  "feedback": [],
+  "settings": {
+    "density": "comfortable",
+    "highContrast": false,
+    "largeText": false,
+    "reducedMotion": false,
+    "autoAdapt": true
+  },
+  "events": [
+    {
+      "id": "12fb7924-3443-4877-87ee-050620462ba8",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Revenue intelligence from the submitted objective.",
+      "at": "2026-12-03T19:50:22.554Z",
+      "intent": "revenue"
+    },
+    {
+      "id": "303a3b7f-19ae-4ae1-a88f-80c7498cb603",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T19:50:06.241Z",
+      "intent": "incident"
+    },
+    {
+      "id": "099df946-8a02-4a7f-91e7-b411ab04bf14",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Customer intelligence from the submitted objective.",
+      "at": "2026-12-03T19:49:28.338Z",
+      "intent": "customer"
+    },
+    {
+      "id": "84fcf6be-389e-489a-ae3c-268ac60373b5",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Trust & security from the submitted objective.",
+      "at": "2026-12-03T19:49:20.312Z",
+      "intent": "security"
+    },
+    {
+      "id": "66fbba25-0f0d-45d5-ba75-54345b5688fd",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Revenue intelligence from the submitted objective.",
+      "at": "2026-12-03T19:49:12.513Z",
+      "intent": "revenue"
+    },
+    {
+      "id": "55625d51-06b4-4c35-80a4-15ef7260c544",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T19:48:33.498Z",
+      "intent": "incident"
+    },
+    {
+      "id": "0fa4e8db-4305-41a4-a9b8-4bdd6db6e060",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Trust & security from the submitted objective.",
+      "at": "2026-12-03T19:44:11.864Z",
+      "intent": "security"
+    },
+    {
+      "id": "adf6ff02-401c-4177-a393-7c1096d86bc3",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Revenue intelligence from the submitted objective.",
+      "at": "2026-12-03T19:44:05.009Z",
+      "intent": "revenue"
+    },
+    {
+      "id": "742a6af6-055a-4458-8b77-d03b45a8d340",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T19:43:58.870Z",
+      "intent": "incident"
+    },
+    {
+      "id": "9558b3c5-2fb7-4451-a19e-8640d871c720",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T19:34:02.655Z",
+      "intent": "incident"
+    },
+    {
+      "id": "a4034353-9164-4350-8ce6-7394de3c80b2",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-8EC1AEBD · Test2 · pending",
+      "at": "2026-12-03T19:03:14.518Z"
+    },
+    {
+      "id": "7c427533-ca66-4899-b5fb-bc9a9b4f9729",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-2E8FCFF0 · Test1 · pending",
+      "at": "2026-12-03T18:59:19.483Z"
+    },
+    {
+      "id": "ca23e54a-7fef-4bda-abbf-9e6442cfd4a9",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-B35C39DA · Test1 · pending",
+      "at": "2026-12-03T18:59:19.281Z"
+    },
+    {
+      "id": "0c23f6f4-df5f-4c87-a68d-a7c72f2e22df",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-965E4694 · Test1 · pending",
+      "at": "2026-12-03T18:59:19.074Z"
+    },
+    {
+      "id": "29a6ebab-cc00-4577-9c09-2f35ef6538d4",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-BFF60EC6 · Test1 · pending",
+      "at": "2026-12-03T18:59:18.587Z"
+    },
+    {
+      "id": "efd040c4-f787-444a-89ac-95b737a9b142",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-C38E1501 · Test1 · pending",
+      "at": "2026-12-03T18:59:17.394Z"
+    },
+    {
+      "id": "a6dda160-4759-49f3-a826-b189c691e9d2",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-0FDB43F8 · Test1 · pending",
+      "at": "2026-12-03T18:59:17.194Z"
+    },
+    {
+      "id": "42378c22-bc47-4374-b7e7-3334d80f944f",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-EBEE49C4 · Test1 · pending",
+      "at": "2026-12-03T18:59:16.498Z"
+    },
+    {
+      "id": "cc351f41-204a-43eb-a102-351fb22b5c1a",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-548A2956 · Test1 · pending",
+      "at": "2026-12-03T18:59:15.690Z"
+    },
+    {
+      "id": "a8853e18-b0a3-4706-90d6-e0d8d524e3a1",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-7F6348A2 · Test1 · pending",
+      "at": "2026-12-03T18:59:14.610Z"
+    },
+    {
+      "id": "b7001c74-5543-4e8d-a8e5-f7e86aa54460",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-8E9877DF · Test1 · pending",
+      "at": "2026-12-03T18:59:13.484Z"
+    },
+    {
+      "id": "47c8d4d0-584b-4ac8-bcc6-eb1d01035aaf",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-E6649677 · Test1 · pending",
+      "at": "2026-12-03T18:59:12.380Z"
+    },
+    {
+      "id": "2033731c-129e-4703-88b6-67e870dfc606",
+      "type": "transaction",
+      "title": "Transaction added",
+      "detail": "TX-1F87A9B7 · Test1 · pending",
+      "at": "2026-12-03T18:59:09.200Z"
+    },
+    {
+      "id": "894ec958-f78c-48c7-8aad-65fa57241d13",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T18:57:29.073Z",
+      "intent": "incident"
+    },
+    {
+      "id": "e75370d7-9c53-4a83-b59b-ecfa5747f3ec",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T17:30:24.788Z",
+      "intent": "incident"
+    },
+    {
+      "id": "0eadb965-0338-4910-8184-db034461efeb",
+      "type": "transaction",
+      "title": "Transaction updated",
+      "detail": "TX-8041 status changed to success.",
+      "at": "2026-12-03T15:00:49.001Z"
+    },
+    {
+      "id": "8500f75c-3c01-4a09-9a9a-2535124c610b",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T15:00:15.732Z",
+      "intent": "incident"
+    },
+    {
+      "id": "1da97e56-de37-48d2-ac2c-585fb498cc6a",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Revenue intelligence from the submitted objective.",
+      "at": "2026-12-03T15:00:15.036Z",
+      "intent": "revenue"
+    },
+    {
+      "id": "6de3898d-c822-4fff-8d4c-396bf2e7adbb",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Operations command from the submitted objective.",
+      "at": "2026-12-03T15:00:13.648Z",
+      "intent": "operations"
+    },
+    {
+      "id": "8b03f6a6-791d-4a01-889b-15fc3edc4349",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Customer intelligence from the submitted objective.",
+      "at": "2026-12-03T15:00:12.663Z",
+      "intent": "customer"
+    },
+    {
+      "id": "a4225f46-1a4f-4bf5-a7b0-4d1dccfff0cc",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Executive briefing from the submitted objective.",
+      "at": "2026-12-03T15:00:10.848Z",
+      "intent": "executive"
+    },
+    {
+      "id": "c569a561-b2f6-400c-951b-de77aab5c5b3",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Executive briefing from the submitted objective.",
+      "at": "2026-12-03T15:00:03.103Z",
+      "intent": "executive"
+    },
+    {
+      "id": "aee9e590-30e3-40dc-8a0f-2f566ec00845",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Revenue intelligence from the submitted objective.",
+      "at": "2026-12-03T14:59:49.485Z",
+      "intent": "revenue"
+    },
+    {
+      "id": "ac38ec40-1b22-4293-8ec0-025abb80c4ef",
+      "type": "intent",
+      "title": "Workspace reconfigured",
+      "detail": "Detected Incident investigation from the submitted objective.",
+      "at": "2026-12-03T14:51:53.902Z",
+      "intent": "incident"
+    }
+  ]
+}
